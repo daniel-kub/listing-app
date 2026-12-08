@@ -31,7 +31,7 @@ function GoogleLogo({ size = 18 }: { size?: number }) {
 }
 
 export default function Menu() {
-  const { signIn, isLoading, error } = useGoogleAuth();
+  const { signIn } = useGoogleAuth();
 
 const handleGoogleLogin = async () => {
   const success = await signIn();
